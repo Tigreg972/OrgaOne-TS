@@ -1,6 +1,6 @@
 # OrgaOne — Version pédagogique M1 DEV
 
-Une reprise des modules principaux du projet OrgaOne V2, avec React, Vite et NestJS, dans les trois workspaces frontend/backend/shared déjà utilisés pendant le cours.
+Une reprise des modules principaux du projet OrgaOne V2, avec React, Vite et NestJS, dans les trois workspaces frontend/backend/shared .
 
 ## Démarrage
 
