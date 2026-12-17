@@ -1,0 +1,12 @@
+{
+  "name": "@orgaone/types",
+  "version": "1.0.0",
+  "private": true,
+  "types": "index.d.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit --strict --skipLibCheck false index.d.ts tests/types.test.ts"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  }
+}
