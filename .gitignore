@@ -6,3 +6,5 @@ dist/
 
 .sauvegarde-*/
 shared-backup-*/
+
+.vite/
